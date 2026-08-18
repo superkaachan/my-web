@@ -1,0 +1,100 @@
+body {
+  background-color: #fff8f0;
+  color: #444;
+  font-family: sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #8b6f8f;
+  text-align: center;
+  font-size: 36px;
+}
+
+h2 {
+  color: #6f8f8b;
+  border-left: 6px solid #b8d8d4;
+  padding-left: 10px;
+  margin-top: 35px;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #eaded5;
+  margin: 40px 0;
+}
+
+/*チャット全体*/
+#chat {
+  margin-top: 25px;
+  padding: 10px;
+}
+
+/*あなたのメッセージ*/
+.user-message {
+  background-color: #dff3ff;
+  padding: 12px 16px;
+  border-radius: 18px;
+  margin: 10px 0;
+  margin-left: 80px;
+  text-align: right;
+}
+
+/*チャッピーのメッセージ*/
+.chappy-message {
+  background-color: #f3e8ff;
+  padding: 12px 16px;
+  border-radius: 18px;
+  margin: 10px 80px 10px 0;
+}
+
+/*スマホでも見やすくする*/
+@media (max-width: 600px) {
+  body {
+    margin: 15px;
+    padding: 10px;
+  }
+
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 21px;
+}
+
+p {
+  font-size: 16px;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.user-message {
+  margin-left: 20px;
+  padding: 10px 14px;
+}
+
+.chappy-message {
+  margin-right: 20px;
+  padding: 10px 14px;
+}
+}
